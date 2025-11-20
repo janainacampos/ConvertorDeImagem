@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "dgSpecHash": "Ita/5XOFzNU=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\janap\\OneDrive\\Desktop\\Convertor de imagem\\Convertor de imagem\\ConvertorDeImagem\\ConvertorDeImagem.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\janap\\.nuget\\packages\\excss\\4.2.3\\excss.4.2.3.nupkg.sha512",
+    "C:\\Users\\janap\\.nuget\\packages\\microsoft.netcore.platforms\\5.0.0\\microsoft.netcore.platforms.5.0.0.nupkg.sha512",
+    "C:\\Users\\janap\\.nuget\\packages\\microsoft.win32.systemevents\\5.0.0\\microsoft.win32.systemevents.5.0.0.nupkg.sha512",
+    "C:\\Users\\janap\\.nuget\\packages\\svg\\3.4.7\\svg.3.4.7.nupkg.sha512",
+    "C:\\Users\\janap\\.nuget\\packages\\system.drawing.common\\5.0.3\\system.drawing.common.5.0.3.nupkg.sha512"
+  ],
+  "logs": []
+}
